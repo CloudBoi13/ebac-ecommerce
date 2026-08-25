@@ -1,0 +1,75 @@
+body {
+  background-color: #1a1a2e;
+  color: #eaeaea;
+  font-family: "Courier New", monospace;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.productos-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.producto-card {
+  background-color: #22223b;
+  border: 2px solid #4a4e69;
+  border-radius: 8px;
+  padding: 15px;
+  width: 250px;
+  text-align: center;
+  position: relative;
+}
+
+.producto-card img {
+  width: 100%;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.producto-card .badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.contacto-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.info-contacto {
+  flex: 1 1 250px;
+  background-color: #22223b;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.form-contacto {
+  flex: 2 1 350px;
+  background-color: #22223b;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+@media (max-width: 576px) {
+  .producto-card {
+    width: 100%;
+  }
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #4a4e69;
+  color: #ffffff;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}
